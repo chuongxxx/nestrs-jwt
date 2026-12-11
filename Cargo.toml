@@ -1,0 +1,22 @@
+[package]
+name = "nestrs-jwt"
+version = "0.2.1"
+edition = "2024"
+rust-version = "1.90"
+description = "JWT service registration for Nest Rust"
+license = "MIT"
+repository = "https://github.com/nestrust/nestrs-jwt"
+homepage = "https://github.com/nestrust/nestrs-jwt"
+documentation = "https://docs.rs/nestrs-jwt"
+readme = "README.md"
+
+[lib]
+name = "nest_jwt"
+path = "index.rs"
+
+[dependencies]
+thiserror = "2"
+serde_json = { version = "1", features = ["preserve_order"] }
+serde = { version = "1", features = ["derive"] }
+jsonwebtoken = "9"
+nest-core = { package = "nestrs-nest", path = "../nestrs-nest/packages/core", version = "0.2.1" }
