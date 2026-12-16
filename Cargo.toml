@@ -19,4 +19,7 @@ thiserror = "2"
 serde_json = { version = "1", features = ["preserve_order"] }
 serde = { version = "1", features = ["derive"] }
 jsonwebtoken = "9"
-nest-core = { package = "nestrs-nest", path = "../nestrs-nest/packages/core", version = "0.2.1" }
+nest-core = { package = "nestrs-nest", version = "0.2.4" }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt"] }
